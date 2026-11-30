@@ -39,6 +39,6 @@
 
 - GitHub: [@mythili322](https://github.com/mythili322)
 
----
+- Email: suryavamshammythili@gmail.com
 
 ⭐ Thanks for visiting my profile!
